@@ -1,1 +1,1 @@
-[HOME](https://github.com/philc/vimium/wiki)
+[HOME](https://github.com/ityuan/likits/wiki)
