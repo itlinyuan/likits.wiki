@@ -1,0 +1,1 @@
+[HOME](https://github.com/philc/vimium/wiki)
