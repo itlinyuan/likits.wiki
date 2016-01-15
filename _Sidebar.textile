@@ -1,3 +1,0 @@
-:yellow_heart: :blue_heart: :purple_heart: :heart: :green_heart: :broken_heart: 
-"HOME":https://github.com/ityuan/likits/wiki
-"Login API":https://github.com/ityuan/likits/wiki
